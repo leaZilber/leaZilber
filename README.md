@@ -25,19 +25,6 @@
 
 ---
 
-### 📸 Screenshots
-
-<!-- Replace with real screenshots taken on DEMO data only (no real names / ID numbers) -->
-| Client card | Cemetery mapping |
-|---|---|
-| ![Client card](screenshots/client-card.png) | ![Cemetery mapping](screenshots/cemetery-map.png) |
-
-| National Insurance reports | Receipts |
-|---|---|
-| ![Reports](screenshots/reports.png) | ![Receipts](screenshots/receipts.png) |
-
----
-
 ### 🏗️ Architecture
 
 ```mermaid
